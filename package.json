@@ -1,0 +1,10 @@
+{
+  "name": "openclaw-deploy",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "openclawd gateway start"
+  },
+  "dependencies": {
+    "openclawd": "latest"
+  }
+}
